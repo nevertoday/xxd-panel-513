@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 513｜Checkerboard Pop Collage: keeps the photo and turns its subject and items into a breezy pop collage on pure white. A realistic cutout with subtle shadow sits before a double-oval checkerboard backdrop, interleaved with flat hard-edged illustrations, highlighter bars and an anthropomorphic doodle. Photo hues stay high-key and vivid, setting one bright accent and crisp black on white, centred with even white space, clear margins and a hairline bottom edge. Streetwear-sticker text in any language (simplified Chinese when used) pairs a stacked upper-left title, upper-right small type, curved English micro-text, arrowed dialogue and a hairline capsule caption. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-513 or asks for a checkerboard pop collage or cutout graphic from a photo.",
+  "short_description": "波普棋盘拼贴：把照片主体写实抠出叠在纯白底的双弧棋盘格前，穿插扁平涂鸦与街头贴签字",
+  "zh-CN": {
+    "name": "波普棋盘拼贴",
+    "tagline": "把照片主体写实抠出叠在纯白底的双弧棋盘格前，穿插扁平涂鸦与街头贴签字。",
+    "look": "上半留着原照片，真实的摄影风貌、细节和光影都在。下半在纯白底色上做成波普拼贴：从照片里提炼出主体与物件，把主体写实抠出并留出投影，叠在双弧棋盘格衬底前，周边物件化成硬边平涂的扁平插画并与主体穿插，字旁缀上拟人涂鸦，再借摄影蒙太奇与高亮色条拉出干脆的图底分离。色相随照片变化，锁定高调鲜亮的明度与纯度，用纯白底托出单色亮彩与浓黑的强对比，通透爽朗、俏皮元气；版面以中轴为骨架、重心压在中央，图文与留白在下半大致相当、密而有序，四边留出页边距不碰画边，下边只留一线。文字不限语种，用中文时一律为简体，不写感悟，字像街头贴签上的字：左上叠排取自照片物件、动作或地点并缀星符色条的主标题，右上用小字配重形成非对称均衡，弧边弯排英文微字作陪衬，下方对白配弯箭头色块，底端用细线胶囊框收住图注，透出鲜活的潮流平面感。",
+    "traits": [
+      "纯白底写实抠像与投影",
+      "双弧棋盘格衬底",
+      "硬边扁平插画与拟人涂鸦",
+      "高调单色亮彩与浓黑对比",
+      "高亮色条与弯箭头对白",
+      "街头贴签排字与细线胶囊图注"
+    ],
+    "good": [
+      "轮廓清晰、带有周边小物的静物与饮品：抹茶拿铁配茶筅、薄荷绿闹钟、圆盆仙人掌、鲜果华夫饼",
+      "神态活泼、衣着或配饰亮眼的人物与宠物：穿红背带裙眨眼的姑娘、戴墨镜系方巾的狗、晴日窗台的橘猫",
+      "色块鲜明、结构清楚的街角小景与晴朗风景：撞色几何建筑与白云、粉绿咖啡馆、椰林碧海与小木船",
+      "光线明亮、主色鲜活的照片，容易抽出高调亮彩并把周边物件画成扁平插画与拟人涂鸦"
+    ],
+    "poor": [
+      "想保留低沉暗调、浓重阴影或做旧低饱和气氛的夜景与情绪照片（画面锁定纯白底与高调鲜亮色彩）",
+      "主体轮廓模糊、与背景糊成一片，或缺少可提炼周边小物的平淡照片",
+      "想要全手绘无写实照片质感，或想写抒情散文与感悟的需求（主体为写实抠出，文字走街头贴签与轻快对白，不写感悟）",
+      "想要满版出血贴边、柔和渐变晕染，或铺满杂乱多色的需求（四边留页边距、采用硬边平涂，并以单色亮彩配浓黑）"
+    ]
+  },
+  "en": {
+    "name": "Checkerboard Pop Collage",
+    "tagline": "Cuts out your subject onto a double-oval checkerboard on white, with flat doodles and sticker-style type.",
+    "look": "The upper half keeps the photograph as it was taken, with its true photographic look, light and detail intact. The lower half turns into a pop collage on a pure-white ground: the photo's subject and surrounding objects are distilled, with the main subject cut out realistically over a subtle shadow and layered in front of a double-oval checkerboard backdrop, interleaved with hard-edged flat illustrations of nearby items, highlighter bars and an anthropomorphic doodle beside the title through crisp photo montage for clear figure-ground separation. Hues follow the photograph while locking into high-key, vivid value and chroma, contrasting a single bright accent and deep crisp black against the white ground in a luminous, breezy, playful and upbeat mood; built along a central axis with centred weight, graphics and white space balance evenly in the lower half, dense yet orderly, with clean margins on every side, nothing touching the edges and only a hairline margin at the bottom. Lettering can be set in any language (using simplified characters when Chinese is chosen) in the lively voice of streetwear stickers with no sentimental reflections: a stacked upper-left main title naming an object, action or place from the photo with an asterisk and highlight bar, counterweighted by small upper-right text for asymmetric balance, tiny curved English micro-text hugging the checkerboard arc, a dialogue line below paired with a curved arrow and colour block, and a bottom caption closed inside a thin hairline capsule frame.",
+    "traits": [
+      "Realistic cutout with subtle shadow",
+      "Double-oval checkerboard backdrop",
+      "Flat illustrations and character doodle",
+      "High-key single accent and crisp black",
+      "Highlighter bars and arrowed dialogue",
+      "Streetwear-sticker type and capsule caption"
+    ],
+    "good": [
+      "Still lifes and drinks with crisp shapes and props: a layered matcha latte with whisk, a mint alarm clock, a potted cactus, a berry waffle",
+      "Expressive people and pets with vivid clothing or accessories: a winking portrait in red overalls, a dog in sunglasses and bandana, a sunlit windowsill cat",
+      "Bright colour-block buildings, small cafés and sunny scenes: a geometric red facade with white clouds, a pink-and-green café, a palm beach with a wooden boat",
+      "Well-lit photos with a clear dominant colour that translates cleanly into a high-key accent alongside flat doodles"
+    ],
+    "poor": [
+      "Dark, moody or night photos meant to keep heavy shadows and muted tones, since the collage locks onto pure white and vivid high-key colour",
+      "Soft, blurry frames where the main subject blends into the background or offers no nearby objects to turn into flat motifs",
+      "Requests for an all-illustrated drawing without photographic realism, or for poetic reflections, since the subject stays a photo cutout and the copy avoids sentimentality",
+      "Requests for edge-to-edge bleed, painterly soft gradients or cluttered multicolour grounds, since the layout keeps clear margins, hard-edged flat fills and a single bright accent with crisp black"
+    ]
+  },
+  "ja": {
+    "name": "チェッカー柄ポップコラージュ",
+    "tagline": "写真の主役をリアルに切り抜いて純白地の双弧チェッカー柄に重ね、フラットな挿絵とステッカー風の文字を添えます。",
+    "look": "上半分は元の写真のまま、写実的な風合いや光、細部が残ります。下半分は純白の地に組むポップなコラージュへと変わり、写真の主役と小物を引き出して主役は影を残したままリアルに切り抜き、双弧のチェッカー柄の下地の手前に重ね、周囲の物は硬い縁の平塗りイラストに描き替えて主役と織り交ぜ、見出しのそばには擬人化した落書きを添え、フォトモンタージュとマーカー風の色帯で図と地をくっきり分けます。色相は写真に合わせつつ高く鮮やかな明度と彩度に整え、純白の地に単色の鮮やかな差し色と濃い黒を対比させて爽やかで弾む調子を作り、中軸を骨組みに重心を中央へ置いて、下半分では図版と余白をおおよそ均等に密でありながら秩序よく配し、四辺に余白をとって端に触れさせず、下端は細い一線ぶんだけ空けます。文字は言語を問わず（中国語を使う場合は簡体字）、感想めいた言葉は避けてストリート系のステッカーのように軽快に組み、左上に写真の物や動き、場所から取った見出しを星印と色帯付きで段組みし、右上の小文字で非対称に釣り合わせ、弧の縁に沿わせた極小の英文、下段の曲がり矢印と色面を添えたせりふ、最下段の細いカプセル枠の図注で締めくくります。",
+    "traits": [
+      "純白地のリアルな切り抜きと影",
+      "双弧のチェッカー柄下地",
+      "平塗りイラストと擬人化落書き",
+      "高明度な単色差し色と濃い黒",
+      "マーカー風色帯と曲がり矢印のせりふ",
+      "ステッカー風の文字と細線カプセル図注"
+    ],
+    "good": [
+      "輪郭がはっきりし、周囲に小物がある静物や飲み物：茶せん付きの抹茶ラテ、ミント色の目覚まし時計、丸鉢のサボテン、苺のワッフル",
+      "表情が生き生きして服装や小物の色が鮮やかな人物やペット：赤いサロペットでウィンクする人、サングラスとバンダナの犬、日向の窓辺の茶トラ猫",
+      "色面や形が明快な街角の建物や晴れた風景：幾何学的な赤い建物と入道雲、ピンクと緑のカフェ、ヤシの浜辺と小舟",
+      "光が明るく主役の色がはっきりした写真（鮮やかな単色の差し色や、小物を描き替えた落書きが映えます）"
+    ],
+    "poor": [
+      "暗く沈んだ雰囲気、重い影、くすんだ色調を残したい夜景や渋い写真（純白地と明るく鮮やかな高調配色になります）",
+      "輪郭がぼけて背景と溶け合っている写真や、周囲に引き出せる小物がない平坦な写真",
+      "写真感をなくした全面手描きや、情緒的なエッセイ・感想を添えたい場合（主役は写真の切り抜きで、文字はステッカー風の軽快な表現に限られます）",
+      "四辺への裁ち落とし、柔らかなグラデーション、多色が入り混じる背景を求める場合（四辺に余白を残し、硬い平塗りと単色差し色・濃黒で組みます）"
+    ]
+  },
+  "ko": {
+    "name": "체커보드 팝 콜라주",
+    "tagline": "사진 속 주체를 사실적으로 오려 순백 바탕의 이중 호 체커보드 앞에 얹고, 플랫 낙서와 스티커풍 글자를 곁들입니다.",
+    "look": "위쪽은 원래 사진 그대로여서 실제 촬영의 질감과 빛, 세부가 남습니다. 아래쪽은 순백 바탕 위의 팝 콜라주로 바뀌어, 사진 속 주체와 주변 사물을 추려낸 뒤 주체는 은은한 그림자를 남긴 채 사실적으로 오려 이중 호 체커보드 배경 앞에 얹고, 주변 사물은 경계가 또렷한 평칠 일러스트로 바꿔 주체와 사이사이 어우러지게 하며, 제목 곁에 의인화 낙서를 더하고 포토몽타주와 형광 색띠로 도형과 바탕을 또렷하게 가릅니다. 색조는 사진을 따르되 높고 선명한 명도와 채도를 유지해 순백 바탕 위에 단색의 밝은 포인트 색과 짙은 검정이 선명하게 맞서며 산뜻하고 경쾌한 생기를 띠고, 중심축을 뼈대로 무게를 가운데에 눌러 아래쪽에서 도판과 여백이 대략 맞먹도록 빽빽하면서도 정돈되게 짜되 네 가장자리에 여백을 남겨 화면 끝에 닿지 않게 하고 아래쪽은 아주 얇은 한 줄만큼만 띄웁니다. 글자는 언어에 제한이 없으며(중국어를 쓸 때는 간체자 사용) 감상문 대신 스트리트 스티커에 적힌 글처럼 경쾌하게 올리되, 왼쪽 위에 사진 속 사물이나 동작, 장소에서 따온 제목을 별표와 색띠와 함께 층층이 쌓고 오른쪽 위 작은 글자로 비대칭 균형을 잡으며, 호의 곡선을 따라 아주 작은 영문 글자를 곁들이고 아래쪽에는 구부러진 화살표와 색면을 붙인 대사를 놓은 뒤 맨 아래 가는 선의 캡슐 틀로 그림 설명을 마무리합니다.",
+    "traits": [
+      "순백 바탕의 사실적 컷아웃과 그림자",
+      "이중 호 체커보드 배경",
+      "평칠 일러스트와 의인화 낙서",
+      "밝고 선명한 단색 포인트와 짙은 검정",
+      "형광 색띠와 곡선 화살표 대사",
+      "스트리트 스티커 글자와 가는 캡슐 캡션"
+    ],
+    "good": [
+      "윤곽이 또렷하고 주변 소품이 함께 있는 정물과 음료: 차선을 곁들인 말차 라떼, 민트색 탁상시계, 둥근 화분의 선인장, 딸기 와플",
+      "표정이 생기 있고 옷차림이나 소품 색이 선명한 인물과 반려동물: 빨간 멜빵치마를 입고 윙크하는 사람, 선글라스와 스카프를 두른 개, 햇살 든 창가의 치즈 고양이",
+      "색면과 구조가 분명한 거리 건물, 작은 카페와 화창한 풍경: 기하학적인 빨간 건물과 뭉게구름, 분홍과 초록의 빈티지 카페, 야자수 해변과 작은 나무배",
+      "빛이 환하고 대표 색이 또렷한 사진(선명한 단색 포인트와 플랫 일러스트·낙서로 옮기기 좋습니다)"
+    ],
+    "poor": [
+      "어둡고 가라앉은 분위기, 짙은 그림자, 채도 낮은 빈티지 톤을 지켜야 하는 야경이나 무거운 사진(순백 바탕과 밝고 선명한 고명도 배색으로 바뀝니다)",
+      "주체 윤곽이 흐릿해 배경과 뭉개지거나 주변에 끌어낼 소품이 없는 밋밋한 사진",
+      "사진 질감 없이 전부 손그림으로 그리거나 서정적인 감상문을 넣고 싶은 경우(주체는 사실적 컷아웃으로 남고, 글은 감상 없이 스티커풍 문구와 대사로 쓰입니다)",
+      "가장자리 끝까지 채우는 풀블리드, 부드러운 그라데이션, 여러 색이 뒤섞인 바탕을 원하는 경우(사방 여백과 딱 떨어지는 평칠, 단색 포인트와 짙은 검정을 지킵니다)"
+    ]
+  },
+  "ar": {
+    "name": "كولاج بوب بنقش الشطرنج",
+    "tagline": "يقصّ عنصر صورتك بواقعية فوق خلفية شطرنجية مزدوجة القوس على بياض ناصع، مع رسوم مسطحة وكتابة تشبه ملصقات الشارع.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، بمظهرها الفوتوغرافي الحقيقي وضوئها وتفاصيلها. ويتحوّل النصف السفلي إلى كولاج بوب على أرضية بيضاء ناصعة: يُستخلص موضوع الصورة والأشياء المحيطة به، فيُقصّ العنصر الرئيسي بواقعية مع ظل خفيف ويُوضع أمام خلفية من رقعة شطرنج مزدوجة القوس، بينما تتحوّل العناصر المجاورة إلى رسوم مسطحة حادة الحواف تتداخل مع العنصر، وتُضاف خربشة مرحة مؤنسنة بجانب العنوان، مع مونتاج فوتوغرافي وأشرطة إبراز لونية تحقق فصلاً حاداً بين الشكل والأرضية. تتبع الدرجات اللونية الصورة مع ثباتها على سطوع عالٍ ونقاء زاهٍ، بحيث يبرز لون ساطع واحد مع أسود قاتم في تباين قوي فوق الأرضية البيضاء بروح مشرقة ومنعشة ومرحة؛ ويقوم التكوين على محور أوسط بثقل مركزي، تتوازن فيه الرسوم والكتابة مع الفراغ الأبيض في النصف السفلي على نحو متقارب ومنظّم رغم الكثافة، مع هوامش واضحة من الجوانب كلها لا يلامس فيها شيء الحواف وهامش سفلي دقيق كالشعرة. وتُكتب النصوص بأي لغة مختارة (وبالحروف الصينية المبسطة عند استخدام الصينية) من دون تأملات عاطفية وبنبرة تشبه كتابة ملصقات الشارع: عنوان رئيسي مكدّس في الأعلى يساراً مستمد من شيء أو حركة أو مكان في الصورة مع نجمة وشريط إبراز، يوازنه نص صغير في الأعلى يميناً بتوازن غير متناظر، وكتابة إنجليزية بالغة الصغر مقوّسة على حافة القوس، وسطر حواري في الأسفل يرافقه سهم منحنٍ وكتلة لونية، وتعليق ختامي داخل إطار كبسولي رفيع عند الأسفل.",
+    "traits": [
+      "قصّ واقعي بظل خفيف على بياض ناصع",
+      "خلفية شطرنجية مزدوجة القوس",
+      "رسوم مسطحة حادة وخربشة مؤنسنة",
+      "لون ساطع واحد وأسود قاتم عالي التباين",
+      "أشرطة إبراز وحوار بسهم منحنٍ",
+      "خط ملصقات الشارع وتعليق بإطار كبسولي"
+    ],
+    "good": [
+      "الطبيعة الصامتة والمشروبات ذات الأشكال الواضحة والأغراض المجاورة: لاتيه ماتشا مع خفاقة، منبّه بلون النعناع، صبار في أصيص دائري، وافل بالفراولة",
+      "الأشخاص والحيوانات الأليفة بتعبيرات حيوية وملابس أو إكسسوارات زاهية: فتاة بملابس حمراء تغمز، كلب بنظارة شمسية ووشاح، قطة برتقالية على حافة نافذة مشمسة",
+      "المباني الملونة والمقاهي الصغيرة والمشاهد المشمسة: واجهة هندسية حمراء مع سحب بيضاء، مقهى وردي وأخضر، شاطئ نخيل مع قارب خشبي",
+      "الصور المضاءة جيداً ذات اللون الغالب الواضح الذي يتحول بصفاء إلى لون ساطع واحد مع رسوم وخربشات مسطحة"
+    ],
+    "poor": [
+      "الصور الليلية أو القاتمة التي يُراد فيها بقاء الظلال الثقيلة والألوان الخافتة، إذ يلتزم التصميم بأرضية بيضاء ناصعة وسطوع عالٍ وزاهٍ",
+      "اللقطات الضبابية التي يندمج فيها العنصر الرئيسي بالخلفية أو تخلو من أغراض مجاورة يمكن تحويلها إلى رسوم مسطحة",
+      "طلب رسم يدوي بالكامل بلا مظهر فوتوغرافي، أو كتابة خواطر وجدانية طويلة، إذ يبقى العنصر مقصوصاً بواقعية وتقتصر الكتابة على عبارات مرحة كملصقات الشارع من دون تأملات",
+      "طلب امتداد العناصر حتى حواف الصفحة أو تدرجات لونية ناعمة أو خلفيات مزدحمة بألوان متعددة، إذ يحافظ التخطيط على هوامش واضحة وملء مسطح حاد ولون ساطع واحد مع الأسود"
+    ]
+  }
+}

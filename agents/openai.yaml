@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 513"
+  short_description: "波普棋盘拼贴：把照片主体写实抠出叠在纯白底的双弧棋盘格前，穿插扁平涂鸦与街头贴签字"
+  default_prompt: "Use $xxd-panel-513 to turn my photo into Checkerboard Pop Collage artwork."
