@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 513｜Checkerboard Pop Collage: keeps the photo and turns its subject and items into a breezy pop collage on pure white. A realistic cutout with subtle shadow sits before a double-oval checkerboard backdrop, interleaved with flat hard-edged illustrations, highlighter bars and an anthropomorphic doodle. Photo hues stay high-key and vivid, setting one bright accent and crisp black on white, centred with even white space, clear margins and a hairline bottom edge. Streetwear-sticker text in any language (simplified Chinese when used) pairs a stacked upper-left title, upper-right small type, curved English micro-text, arrowed dialogue and a hairline capsule caption. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-513 or asks for a checkerboard pop collage or cutout graphic from a photo.",
-  "short_description": "波普棋盘拼贴：把照片主体写实抠出叠在纯白底的双弧棋盘格前，穿插扁平涂鸦与街头贴签字",
+  "short_description": "双弧棋盘彩带·波普拼贴·潮玩挂卡：把照片主体写实抠出叠在纯白底的双弧棋盘格前，穿插扁平涂鸦与街头贴签字",
   "zh-CN": {
-    "name": "波普棋盘拼贴",
+    "name": "双弧棋盘彩带·波普拼贴·潮玩挂卡",
+    "old_name": "波普棋盘拼贴",
+    "open": "嫌照片太素，背后垫上双弧棋盘格，周围贴一圈拟人涂鸦。实拍和贴纸凑在白底上，像张潮玩挂卡。",
+    "points": [
+      {
+        "title": "弯箭头替眼睛领路",
+        "text": "穿红旗袍撑伞那张，左上标题垫了亮黄，右边配着玫红弯箭头。你的眼睛先被亮黄勾住，再顺着格纹和弯箭头滑回她身上。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "借一颗球的颜色串场",
+        "text": "叼球的小卷毛狗沿毛边抠出，外圈滚着亮黄边。嘴里橙球的颜色借给了棋盘格和弯箭头。同一种橙色串起底纹和涂鸦，真狗和漫画就不会各玩各的。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "拼贴想热闹又不乱，提示词里先把白底留够，四边留边距别碰边。底子够白，贴纸贴得再密也不会挤。",
+    "trick_prompt": "纯白底波普拼贴，主体写实抠出放正中，衬双弧棋盘格；从原图借色提亮，左上色条大字配弯箭头和拟人涂鸦；留足白底，四边留边距。",
+    "when": "照片本身自带亮色或者小道具的时候用：叼玩具的宠物、打伞的人、花束，或者彩色摆件。",
     "tagline": "把照片主体写实抠出叠在纯白底的双弧棋盘格前，穿插扁平涂鸦与街头贴签字。",
     "look": "上半留着原照片，真实的摄影风貌、细节和光影都在。下半在纯白底色上做成波普拼贴：从照片里提炼出主体与物件，把主体写实抠出并留出投影，叠在双弧棋盘格衬底前，周边物件化成硬边平涂的扁平插画并与主体穿插，字旁缀上拟人涂鸦，再借摄影蒙太奇与高亮色条拉出干脆的图底分离。色相随照片变化，锁定高调鲜亮的明度与纯度，用纯白底托出单色亮彩与浓黑的强对比，通透爽朗、俏皮元气；版面以中轴为骨架、重心压在中央，图文与留白在下半大致相当、密而有序，四边留出页边距不碰画边，下边只留一线。文字不限语种，用中文时一律为简体，不写感悟，字像街头贴签上的字：左上叠排取自照片物件、动作或地点并缀星符色条的主标题，右上用小字配重形成非对称均衡，弧边弯排英文微字作陪衬，下方对白配弯箭头色块，底端用细线胶囊框收住图注，透出鲜活的潮流平面感。",
     "traits": [
